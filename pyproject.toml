@@ -24,4 +24,6 @@ dependencies = [
     "langchain-text-splitters>=1.1.2",
     "pillow>=12.2.0",
     "torchvision>=0.27.0",
+    "fastapi[standard]>=0.168.0",
+    "uvicorn>=0.56.0",
 ]
